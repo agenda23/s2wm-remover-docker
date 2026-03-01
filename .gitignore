@@ -1,0 +1,20 @@
+# Data and Cache
+data/
+hf_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Agent/Conversation logs
+.conversation/
+.agents/
+.agent/
+
+# OS
+.DS_Store
+Thumbs.db
